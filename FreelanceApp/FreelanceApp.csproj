@@ -17,7 +17,12 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Helper\" />
+    <Folder Include="Helpers\Implementation\" />
+    <Folder Include="Helpers\Interface\" />
+    <Folder Include="Servies\Implementation\" />
+    <Folder Include="Servies\Interface\" />
   </ItemGroup>
+
+
 
 </Project>
